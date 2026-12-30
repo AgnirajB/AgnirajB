@@ -23,16 +23,16 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 ---
 
-### Experience Highlights
+### Experience
 
-| Role & Organization | Period | Key Impact |
-| :--- | :--- | :--- |
-| **Machine Learning Engineer 3** · **Adobe** | Nov 2025 – Present | Built Adobe's **Voice of Customer (VoC) RAG chatbot** and architected a **unified VoC data & vector search platform** consolidating internal and external social feedback streams across Adobe. |
-| **Data Engineer (SDE 3)** · **Adobe** | Feb 2025 – Nov 2025 | Built a reusable **Feather ML feature store** cutting compute costs by **60%**; contributed to an **AI-powered enterprise sales assistant** for personalized client outreach. |
-| **Data Engineer (SDE 2)** · **Adobe** | May 2023 – Feb 2025 | Built production **Azure Databricks ETL pipelines** reducing runtime & cost by **up to 70%**; contributed to an **internal Adobe-wide GenAI platform** adopted across **120+ projects**. |
-| **Data Engineer Intern** · **Adobe** | Jun 2022 – Sep 2022 | Migrated Hadoop pipelines to **Azure Databricks** and implemented **Delta Lake CDC**, accelerating query performance by **5–10x**. |
-| **Data Engineer 2 & Data Engineer** · **PayPal** | Jul 2019 – Aug 2021 | Built high-volume Spark ETL pipelines for **PayPal Global & GoPay China** with **Kafka** real-time job monitoring; developed **TensorFlow autoencoder + SHAP** anomaly detection & root-cause analysis for payment outliers. |
-| **Software Engineer Intern** · **Samsung R&D** | May 2018 – Jul 2018 | Built a **neural-network CDN recommendation engine** optimizing delivery latency and cost from request parameters. |
+| Company | Roles |
+| :--- | :--- |
+| **Adobe** | Machine Learning Engineer 3 · Data Engineer (SDE 3) · Data Engineer (SDE 2) · Data Engineer Intern |
+| **UC Irvine** | Teaching Assistant (MS Capstone Design) |
+| **PayPal** | Data Engineer 2 · Data Engineer |
+| **Samsung R&D** | Software Engineer Intern |
+
+> For full role details, timelines, and impact highlights, see my [portfolio](https://agnirajb.github.io#experience) or [LinkedIn](https://www.linkedin.com/in/agnirajbaikani/).
 
 ---
 
