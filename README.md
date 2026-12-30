@@ -2,7 +2,7 @@
 
 # Agni Raj Baikani
 
-**Machine Learning Engineer 3 at Adobe · GenAI, Agentic Systems & Data Platforms**  
+**Machine Learning Engineer at Adobe · GenAI, Agentic Systems & Data Engineering**  
 San Francisco Bay Area, CA · MS CS @ UC Irvine · B.Tech @ IIT Madras
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-agnirajb.github.io-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://agnirajb.github.io)
@@ -17,8 +17,8 @@ San Francisco Bay Area, CA · MS CS @ UC Irvine · B.Tech @ IIT Madras
 
 I am an **AI & Data Engineer** with **5+ years of industry experience** across **Adobe**, **PayPal**, and **Samsung R&D**, working at the intersection of **production Generative AI**, **large-scale data engineering**, **machine learning**, and **distributed systems**.
 
-- Building production **RAG systems**, **unified vector search platforms**, **agentic workflows**, and **enterprise ML feature stores** at **Adobe**.
-- Passionate about architecting resilient data platforms, operationalizing ML pipelines at scale, and shipping practical GenAI applications from cloud to edge.
+- Building production **RAG systems**, **agentic workflows**, **high-volume data pipelines**, and **enterprise ML feature store** at **Adobe**.
+- Passionate about architecting resilient data platforms, operationalizing ML pipelines at scale, and shipping agentic workflows.
 - Hold an **M.S. in Computer Science** from **UC Irvine** and a **B.Tech in Electrical Engineering** from **IIT Madras**.
 
 ---
@@ -73,16 +73,9 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 ### Core Tech Stack
 
 - **GenAI & Agentic AI:** Generative AI · RAG · Agentic Workflows · AI Agents · Vector Search · Azure OpenAI · Google Gemini API · Model Context Protocol (MCP)
-- **Machine Learning & DL:** PyTorch · TensorFlow · Keras · scikit-learn · SHAP · Autoencoders · Feature Stores (Feather)
 - **Data Engineering & Big Data:** Azure Databricks · Apache Spark · PySpark · Delta Lake · Apache Airflow · Apache Kafka · Hadoop · Hive · ETL & CDC · Pandas
+- **Machine Learning & DL:** PyTorch · TensorFlow · Keras · scikit-learn · SHAP · Autoencoders · Feature Stores (Feathr LinkedIn's, Databricks feature store, Featurion)
 - **Languages & Cloud:** Python · C++ · C · SQL · Java · Microsoft Azure · Google Cloud Platform (GCP) · FastAPI · PostgreSQL · MySQL
 
 ---
 
-### Talks, Recognition & Education
-
-- **Conference Speaker** — Presented *"Real-time Fraud Detection using Deep Learning in the Fintech Industry"* at **GIDS.AI&ML/Data 2020** (Great International Developer Summit).
-- **Innovation Bravo Award** — Recognized at **PayPal** for automating Spark ETL engineering workflows.
-- **IIT JEE Mains (2015)** — Ranked **723** among **1.3 million** candidates (top 0.06%).
-- **University of California, Irvine** — *M.S. in Computer Science* (2021 – 2023) · *Teaching Assistant, MS Capstone Design*
-- **Indian Institute of Technology, Madras (IIT Madras)** — *B.Tech in Electrical Engineering* (2015 – 2019)
