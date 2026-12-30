@@ -19,7 +19,7 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 - Building production **RAG systems**, **agentic workflows**, **high-volume data pipelines**, and **enterprise ML feature store** at **Adobe**.
 - Passionate about architecting resilient data platforms, operationalizing ML pipelines at scale, and shipping agentic workflows.
-- Hold an **M.S. in Computer Science** from **UC Irvine** and a **B.Tech in Electrical Engineering** from **IIT Madras**.
+- Hold an **M.S. in Computer Science** from **UC Irvine** and a **B.Tech from **IIT Madras**.
 
 ---
 
