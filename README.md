@@ -19,7 +19,7 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 - Building production **RAG systems**, **unified vector search platforms**, **agentic workflows**, and **enterprise ML feature stores** at **Adobe**.
 - Passionate about architecting resilient data platforms, operationalizing ML pipelines at scale, and shipping practical GenAI applications from cloud to edge.
-- Hold an **M.S. in Computer Science** from **UC Irvine** and a **Bachelor's in Electrical & Electronics Engineering** from **IIT Madras**.
+- Hold an **M.S. in Computer Science** from **UC Irvine** and a **B.Tech in Electrical Engineering** from **IIT Madras**.
 
 ---
 
@@ -30,9 +30,9 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 | **Machine Learning Engineer 3** · **Adobe** | Nov 2025 – Present | Built Adobe's **Voice of Customer (VoC) RAG chatbot** and architected a **unified VoC data & vector search platform** consolidating internal and external social feedback streams across Adobe. |
 | **Data Engineer (SDE 3)** · **Adobe** | Feb 2025 – Nov 2025 | Built a reusable **Feather ML feature store** cutting compute costs by **60%**; contributed to an **AI-powered enterprise sales assistant** for personalized client outreach. |
 | **Data Engineer (SDE 2)** · **Adobe** | May 2023 – Feb 2025 | Built production **Azure Databricks ETL pipelines** reducing runtime & cost by **up to 70%**; contributed to an **internal Adobe-wide GenAI platform** adopted across **120+ projects**. |
-| **Data Engineer Intern** · **Adobe** | Jun 2022 – Sep 2022 | Implemented **Change Data Capture (CDC)** with Delta Lake, accelerating query performance by **5–10x**. |
-| **Data Engineer 2 & Data Engineer** · **PayPal** | Jul 2019 – Aug 2021 | Built high-volume payment pipelines for **PayPal Global & GoPay China**; developed **TensorFlow autoencoder + SHAP** anomaly detection & root-cause analysis for payment outliers. |
-| **Software Engineer Intern** · **Samsung R&D** | May 2018 – Jul 2018 | Built a **neural-network CDN recommendation engine** optimizing latency and cost from request parameters. |
+| **Data Engineer Intern** · **Adobe** | Jun 2022 – Sep 2022 | Migrated Hadoop pipelines to **Azure Databricks** and implemented **Delta Lake CDC**, accelerating query performance by **5–10x**. |
+| **Data Engineer 2 & Data Engineer** · **PayPal** | Jul 2019 – Aug 2021 | Built high-volume Spark ETL pipelines for **PayPal Global & GoPay China** with **Kafka** real-time job monitoring; developed **TensorFlow autoencoder + SHAP** anomaly detection & root-cause analysis for payment outliers. |
+| **Software Engineer Intern** · **Samsung R&D** | May 2018 – Jul 2018 | Built a **neural-network CDN recommendation engine** optimizing delivery latency and cost from request parameters. |
 
 ---
 
@@ -65,8 +65,8 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
   </tr>
 </table>
 
-> Also see: [**Hospital Readmission Prediction (Diabetes 130-US Hospitals)**](https://github.com/AgnirajB/Diabetes-data-analysis) — Comparative modeling with Random Forests, ensembles, and neural networks.  
-> Explore full project details & interactive CV at **[agnirajb.github.io](https://agnirajb.github.io)**.
+> Also see: [**Hospital Readmission Prediction (Diabetes 130-US Hospitals)**](https://github.com/AgnirajB/Diabetes-data-analysis) (~87% accuracy with Random Forests & ensemble models).  
+> Explore full project details, coursework, and interactive CV at **[agnirajb.github.io](https://agnirajb.github.io)**.
 
 ---
 
@@ -75,11 +75,14 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 - **GenAI & Agentic AI:** Generative AI · RAG · Agentic Workflows · AI Agents · Vector Search · Azure OpenAI · Google Gemini API · Model Context Protocol (MCP)
 - **Machine Learning & DL:** PyTorch · TensorFlow · Keras · scikit-learn · SHAP · Autoencoders · Feature Stores (Feather)
 - **Data Engineering & Big Data:** Azure Databricks · Apache Spark · PySpark · Delta Lake · Apache Airflow · Apache Kafka · Hadoop · Hive · ETL & CDC · Pandas
-- **Languages & Cloud:** Python · C++ · C · SQL · Java · Microsoft Azure · Google Cloud Platform (GCP) · FastAPI · MySQL
+- **Languages & Cloud:** Python · C++ · C · SQL · Java · Microsoft Azure · Google Cloud Platform (GCP) · FastAPI · PostgreSQL · MySQL
 
 ---
 
-### Education
+### Talks, Recognition & Education
 
-- **University of California, Irvine** — *M.S. in Computer Science* (Donald Bren School of ICS · 2021 – 2023) · *Teaching Assistant, MS Capstone Design*
-- **Indian Institute of Technology, Madras (IIT Madras)** — *B.Tech in Electrical & Electronics Engineering* (2015 – 2019)
+- **Conference Speaker** — Presented *"Real-time Fraud Detection using Deep Learning in the Fintech Industry"* at **GIDS.AI&ML/Data 2020** (Great International Developer Summit).
+- **Innovation Bravo Award** — Recognized at **PayPal** for automating Spark ETL engineering workflows.
+- **IIT JEE Mains (2015)** — Ranked **723** among **1.3 million** candidates (top 0.06%).
+- **University of California, Irvine** — *M.S. in Computer Science* (2021 – 2023) · *Teaching Assistant, MS Capstone Design*
+- **Indian Institute of Technology, Madras (IIT Madras)** — *B.Tech in Electrical Engineering* (2015 – 2019)
