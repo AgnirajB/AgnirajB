@@ -2,7 +2,7 @@
 
 # Agni Raj Baikani
 
-**AI & Data Engineer at Adobe · Building Production Agentic AI & RAG Workflows and Data-Intensive Applications**  
+**AI & Data Engineer at Adobe · Building Production Agentic AI, RAG Workflows and Data-Intensive Applications**  
 San Francisco Bay Area, CA · MS CS @ UC Irvine · B.Tech @ IIT Madras
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-agnirajb.github.io-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://agnirajb.github.io)
