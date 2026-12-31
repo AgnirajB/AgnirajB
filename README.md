@@ -27,9 +27,9 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 | Company | Roles |
 | :--- | :--- |
-| **Adobe** | Machine Learning Engineer 3 · Data Engineer (SDE 3) · Data Engineer (SDE 2) · Data Engineer Intern |
-| **UC Irvine** | Teaching Assistant (MS Capstone Design) |
-| **PayPal** | Data Engineer 2 · Data Engineer |
+| **Adobe** | Machine Learning Engineer 3 · Data Engineer (SDE 2) · Data Engineer Intern |
+| **UC Irvine** | Teaching Assistant (MS Capstone Project Courses) |
+| **PayPal** | Data Engineer 2 |
 | **Samsung R&D** | Software Engineer Intern |
 
 > For full role details, timelines, and impact highlights, see my [portfolio](https://agnirajb.github.io#experience) or [LinkedIn](https://www.linkedin.com/in/agnirajbaikani/).
