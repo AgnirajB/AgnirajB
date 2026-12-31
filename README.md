@@ -36,6 +36,15 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 ---
 
+### Core Tech Stack
+
+- **GenAI & Agentic AI:** Generative AI · RAG · Agentic Workflows · AI Agents · Vector Search · Azure OpenAI · Google Gemini API · Model Context Protocol (MCP)
+- **Data Engineering & Big Data:** Azure Databricks · Apache Spark · PySpark · Delta Lake · Apache Airflow · Apache Kafka · Hadoop · Hive · ETL & CDC · Pandas
+- **Machine Learning & DL:** PyTorch · TensorFlow · Keras · scikit-learn · SHAP · Autoencoders · Feature Stores (Feathr LinkedIn's, Databricks feature store, Featurion)
+- **Languages & Cloud:** Python · C++ · C · SQL · Java · Microsoft Azure · Google Cloud Platform (GCP) · FastAPI · PostgreSQL · MySQL
+
+---
+
 ### Featured Projects
 
 <table>
@@ -67,15 +76,6 @@ I am an **AI & Data Engineer** with **5+ years of industry experience** across *
 
 > Also see: [**Hospital Readmission Prediction (Diabetes 130-US Hospitals)**](https://github.com/AgnirajB/Diabetes-data-analysis) (~87% accuracy with Random Forests & ensemble models).  
 > Explore full project details, coursework, and interactive CV at **[agnirajb.github.io](https://agnirajb.github.io)**.
-
----
-
-### Core Tech Stack
-
-- **GenAI & Agentic AI:** Generative AI · RAG · Agentic Workflows · AI Agents · Vector Search · Azure OpenAI · Google Gemini API · Model Context Protocol (MCP)
-- **Data Engineering & Big Data:** Azure Databricks · Apache Spark · PySpark · Delta Lake · Apache Airflow · Apache Kafka · Hadoop · Hive · ETL & CDC · Pandas
-- **Machine Learning & DL:** PyTorch · TensorFlow · Keras · scikit-learn · SHAP · Autoencoders · Feature Stores (Feathr LinkedIn's, Databricks feature store, Featurion)
-- **Languages & Cloud:** Python · C++ · C · SQL · Java · Microsoft Azure · Google Cloud Platform (GCP) · FastAPI · PostgreSQL · MySQL
 
 ---
 
