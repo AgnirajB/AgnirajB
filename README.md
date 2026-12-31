@@ -2,7 +2,7 @@
 
 # Agni Raj Baikani
 
-**Machine Learning Engineer at Adobe · GenAI, Agentic Systems & Data Engineering**  
+**AI & Data Engineer at Adobe · GenAI, Agentic Systems & Data Engineering**  
 San Francisco Bay Area, CA · MS CS @ UC Irvine · B.Tech @ IIT Madras
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-agnirajb.github.io-4F46E5?style=for-the-badge&logo=vercel&logoColor=white)](https://agnirajb.github.io)
